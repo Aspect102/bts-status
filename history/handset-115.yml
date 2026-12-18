@@ -1,7 +1,7 @@
 url: https://bts-metrics.su.bath.ac.uk/api/prometheus/grafana/api/v1/rules
 status: down
 code: 200
-responseTime: 1075
-lastUpdated: 2026-12-17T03:08:59.682Z
+responseTime: 1005
+lastUpdated: 2026-12-18T02:02:34.458Z
 startTime: 2026-05-13T14:21:30.672Z
 generator: Upptime <https://github.com/upptime/upptime>
